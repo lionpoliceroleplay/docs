@@ -1,112 +1,3 @@
-    L0stedMrlion
-    mintlify-docs
-
-Repository navigation
-
-    Code
-    Issues
-    Pull requests
-    Agents
-    Actions
-    Projects
-    Wiki
-    Security and quality
-    Insights
-    Settings
-
-Files
-tT
-
-    logo
-    public
-    .mintignore
-    AGENTS.md
-    LICENSE
-    README.md
-    branding.mdx
-    civilian.mdx
-    discord.mdx
-    docs.json
-    favicon.svg
-    index.mdx
-    package-lock.json
-    robots.txt
-
-    mintlify-docs
-
-/
-in
-main
-
-    Edit
-    Preview
-
-Indent mode
-Indent size
-Line wrap mode
-Editing index.mdx file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
 ---
 title: "Pravidla projektu"
 description: "Kompletní kodex pravidel pro Lion Police Roleplay. Vše, co potřebujete vědět pro kvalitní RP zážitek."
@@ -169,4 +60,674 @@ Vaše činy, emoce a reakce by měly odpovídat charakteru a historii Vaší pos
 </Step>
 
 <Step title="Out of Character (OOC)" icon="messages">
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
+  **Mimo postavu / Hráč.** Komunikace mimo postavu (za Vás jako hráče). Vše, co
+  se týká reálného světa, technických problémů nebo komunikace mezi hráči.
+</Step>
+
+<Step title="PK (Player Kill)" icon="heart-crack">
+<div id="step-pk" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Stav bezvědomí.** Stav, kdy je Vaše postava v "dead screenu". Postava si po
+oživení **nepamatuje** vše, co se stalo od momentu upadnutí do bezvědomí až po samotné oživení.
+
+</Step>
+
+<Step title="CK (Character Kill)" icon="skull">
+  **Definitivní smrt postavy.** Znamená úplný a definitivní konec Vašeho
+  charakteru. Postava je smazána a za tento charakter již nelze nadále hrát.
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="terminal" iconType="solid" className="mr-2" /> RP Příkazy
+
+<Steps>
+
+<Step title="/me <text>" icon="person-walking">
+Nahrazuje animaci, kterou postava dělá.
+
+**Příklad použití:**
+
+<ul>
+<li>/me Vytahuje peněženku</li>
+<li>/me Dívá se na hodinky</li>
+</ul>
+</Step>
+
+<Step title="/do <text>" icon="circle-info">
+Popisuje stav okolí nebo postavy.
+
+**Příklad použití:**
+
+<ul>
+  <li>/do Krvácí z nosu</li>
+  <li>/do Má zlomenou nohu</li>
+</ul>
+
+<div className="relative group overflow-hidden p-5 bg-white/[0.03] border border-white/10 border-l-[#ef4444]/50 border-l-4 rounded-r-2xl rounded-l-md transition-all hover:bg-white/[0.05] hover:border-l-[#ef4444] mt-4 mb-4">
+	<div className="relative flex items-center gap-4">
+		<Icon
+			icon="triangle-exclamation"
+			iconType="solid"
+			color="#ef4444"
+			size={26}
+			className="opacity-80 group-hover:opacity-100 transition-opacity shrink-0"
+		/>
+		<p className="text-white/60 text-sm m-0">
+			**Důležité:** /do musí být vždy **100% PRAVDIVÉ**! Do /do **nesmíte**
+			lhát.
+		</p>
+	</div>
+</div>
+</Step>
+
+<Step title="/try" icon="dice">
+Slouží pro náhodné vyhození ANO/NE.
+
+**Příklad použití:**
+
+<ul>
+<li>/do Snaží se otevřít dveře</li>
+<li>/try Povedlo se mu to?</li>
+</ul>
+</Step>
+
+<Step title="/doc <číslo>" icon="clock">
+Odpočítávání delších činností v sekundách.
+
+**Příklad použití:**
+
+<ul>
+<li>/do Doktor začíná provádět operaci</li>
+<li>/doc 60</li>
+</ul>
+</Step>
+
+<Step title="/stav <text>" icon="stethoscope">
+Slouží k popisu aktuálního stavu vaší postavy.
+
+**Příklad použití:**
+
+<ul>
+<li>/stav Je pod vlivem alkoholu</li>
+<li>/stav Má silné odřeniny na rukou</li>
+</ul>
+
+<div className="relative group overflow-hidden p-5 bg-white/[0.03] border border-white/10 border-l-[#ef4444]/50 border-l-4 rounded-r-2xl rounded-l-md transition-all hover:bg-white/[0.05] hover:border-l-[#ef4444] mt-4 mb-4">
+  <div className="relative flex items-center gap-4">
+    <Icon
+      icon="triangle-exclamation"
+      iconType="solid"
+      color="#ef4444"
+      size={26}
+      className="opacity-80 group-hover:opacity-100 transition-opacity shrink-0"
+    />
+    <p className="text-white/60 text-sm m-0">
+      Je **zakázáno RPit** například /stav Zamyšlený; zamyšlen a další tyto
+      podobné stavy.
+    </p>
+  </div>
+</div>
+
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="gavel" iconType="solid" className="mr-2" /> Hlavní pravidla
+
+Podrobný rozbor pravidel, které jsou k nutné k udržování kvality RP.
+
+<Steps>
+
+<Step title="Metagaming" icon="brain">
+<div id="step-metagaming" style={{ position: 'relative', top: '-110px', visibility: 'hidden' }} />
+
+**Zneužití OOC informací v IC.**
+Přísný zákaz využívání věcí, které jste se dozvěděli mimo hru (Discord, stream, soukromé zprávy (DMs)) ve svůj prospěch v IC.
+
+</Step>
+
+<Step title="Mixing" icon="shuffle">
+<div id="step-mixing" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Míchání OOC věcí do IC.** Přenášení OOC věci do IC.
+
+**Příklad porušení tohoto pravidla:**
+
+<ul>
+<li>Padá mi hra, počkejte.</li>
+<li>Viděli jste toho hráče na streamu?</li>
+<li>Nevíš, kde je admin?</li>
+<li>Celému městu spadla hra.</li>
+</ul>
+</Step>
+
+<Step title="Powergaming" icon="dumbbell">
+<div id="step-powergaming" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Provádění nerealistických činností.** Provádění věcí, které hra dovolí, ale v realitě to není fyzicky možné.
+
+**Příklady porušení tohoto pravidla:**
+
+<ul>
+<li>/me Zvedá auta nad sebe</li>
+<li>/me Kope do trezoru a tím ho otevírá</li>
+</ul>
+</Step>
+
+
+<Step title="Injuries" icon="syringe">
+<div id="step-injuries" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Povinnost RPit zranění.**
+Máte povinnost přiměřeně RPit zranění, které vaše postava utrpěla.
+
+**Pravidla a příklady:**
+
+<ul>
+  <li>Nesmíte bezproblémově běhat nebo skákat po těžké autonehodě.</li>
+  <li>Střelné rány se RPí (ošetřují/dohrávají) až po skončení aktivní akce, pokud to situace vyžaduje. Ostatní zranění se RPí ihned.</li>
+</ul>
+</Step>
+
+<Step title="PassiveRP" icon="city">
+<div id="step-passive" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Vnímání okolního světa.**
+Berte na vědomí, že se nacházíte v miliónovém městě. I když nevidíte ostatní hráče, na veřejných místech nejste sami. Na ulicích je neustále mnoho lidí, kteří si všímají dění kolem sebe.
+
+**Pravidla a příklady porušení tohoto pravidla:**
+
+<ul>
+  <li>
+    Po příjezdu na dispatch automaticky považovat nejbližšího hráče za viníka
+    (třeba z prodeje drog/pickpocketingu/a další...) jen proto, že je v danou
+    chvíli jediným hráčem v oblasti či na serveru.
+  </li>
+  <li>
+    Po nalezení odloženého vozidla automaticky vyhodnotit, že patří nejbližšímu
+    hráči, bez další RP návaznosti.
+  </li>
+  <li>
+    Po oznámení krádeže vozidla, předmětů apod. okamžitě obvinit jediného
+    hráče v oblasti bez zjišťování svědků, kamer nebo dalších
+    informací.
+  </li>
+</ul>
+</Step>
+
+<Step title="Peace time" icon="leaf">
+<div id="step-peacetime" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Doba klidu.**
+Je doba, kdy nesmí být zahajovány nelegální RP akce. Tato doba slouží např. při poradách, kdy jednotky nejsou schopny reagovat.
+
+**Důležité:**
+
+<ul>
+  <li>Peacetime může vyhlásit **pouze člen Admin Teamu**.</li>
+  <li>Během Peacetime je zakázáno zahajovat nelegální RP akce (vykrádání, únosy, krádeže vozidel apod.).</li>
+  <li>RP situace zahájené před vyhlášením Peacetime musí všichni účastníci dokončit co nejrychleji, avšak v souladu s pravidly RP, bez zbytečného prodlužování nebo eskalace. Admin Team může stanovit jiný postup.</li>
+  <li>Řádný výkon služby státních složek a přiměřená sebeobrana zůstávají povoleny.</li>
+</ul>
+</Step>
+
+<Step title="GrossRP" icon="biohazard">
+<div id="step-grossrp" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Nechutné nebo extrémní RP.**
+Mezi GrossRP patří mučení, sexuální obtěžování, extrémní násilí apod.
+
+**Pravidla:**
+
+<ul>
+  <li>GrossRP se může RPit **pouze s povolením** od všech účastníků RP akce.</li>
+  <li>Je přísně zakázáno používat **N-WORD** (v IC i OOC). Vztahuje se na všechny jeho formy.</li>
+  <li>Je zakázáno propagovat jakékoliv teroristické organizace nebo skupiny.</li>
+</ul>
+</Step>
+
+<Step title="Asspulling" icon="gun">
+<div id="step-asspulling" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Nereálné nošení věcí.**
+Vztahuje se na vytahování velkých předmětů nebo zbraní "z ničeho".
+
+**Pravidla:**
+
+<ul>
+  <li>Dlouhé zbraně (pušky, samopaly) je nutné mít viditelně na zádech nebo je zaRPit (např. vytažení z kufru auta).</li>
+  <li>**Výjimka:** Členové LSPD nemusí popruh na zbraň RPit, pokud jej mají jako součást výstroje.</li>
+</ul>
+</Step>
+
+<Step title="Pravidlo inventáře" icon="briefcase">
+<div id="step-inventory" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Vše co má vaše postava v inventáři, má u sebe.** Níže jsou sepsána konkrétní pravidla a příklady, které se k tomuto pravidlu vážou.
+
+**Pravidla a příklady:**
+
+<ul>
+  <li>Nesmíte tvrdit, že věc, kterou máte u sebe v inventáři, u sebe ve skutečnosti "nemáte".</li>
+  <li>Při prohledávání jiným hráčem je obsah inventáře brán jako konečný a pravdivý stav věcí, které má postava u sebe.</li>
+  <li>Pokud chcete v RP tvrdit, že u sebe konkrétní věc nemáte, musíte ji z inventáře fyzicky odstranit (odložit do kufru, zahodit, předat) ještě před započetím prohledání.</li>
+  <li>**Výjimka:** Služební výbavu příslušníků LEO je v odůvodněné RP situaci možné dočasně odebrat prostřednictvím příkazu `/me`, nikoliv fyzicky z inventáře. Po řádném zaRPení odebrání nesmí dotčený hráč výbavu používat, dokud ji v rámci RP nezíská zpět.</li>
+</ul>
+</Step>
+
+<Step title="Převádění majetku mezi postavami" icon="arrows-left-right">
+  Hráč má zakázáno přímo či nepřímo převádět předměty, finanční prostředky, vozidla nebo jiný majetek mezi svými postavami, a to ani prostřednictvím jiného hráče či odložením majetku na určité místo. Každá postava musí získávat svůj majetek nezávisle na ostatních postavách daného hráče.
+</Step>
+
+<Step title="Combat log" icon="plug">
+<div id="step-zakazy" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+<div id="step-combatlog" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Vynucené odpojení se z RP akce.**
+Úmyslné opuštění hry během probíhající interakce.
+
+**Pravidla:**
+
+<ul>
+  <li>Jestli vám spadne hra/internet, musíte se do RP akce co nejdříve napojit zpět. V případě připojení do akce musíte pokračovat v RP.</li>
+  <li>Pokud potřebujete nutně odejít, musíte to oznámit všem účastníkům přes OOC chat a dohodnout se.</li>
+</ul>
+</Step>
+
+<Step title="FearRP" icon="face-frown">
+<div id="step-fearrp" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Princip strachu.**
+Vaše postava musí mít strach z určitých věcí. FearRP rozdělujeme na několik základních kategorií:
+
+<ul>
+  <li>**Death Fear:** Strach ze smrti a těžkého zranění.</li>
+  <li>**Cop Fear:** Strach z policie a autorit.</li>
+  <li>**Hood Fear:** Strach z nebezpečných čtvrtí a gangsterů.</li>
+  <li>**Job Fear:** Strach ze ztráty zaměstnání nebo postavení.</li>
+  <li>**Dog Fear:** Strach ze psů, zejména bojových plemen a policejních K-9.</li>
+  <li>**Jail Fear:** Strach a povinnost předvádět určitý strach vůči vězení, bude se tedy chovat tak aby ve vězení neskončil nebo skončil s co nejmenším trestem.</li>
+</ul>
+</Step>
+
+<Step title="PK (Player Kill) & CK (Character Kill)" icon="skull-crossbones">
+<div id="step-osudy" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Osudy Vaší postavy po smrti.**
+
+<ul>
+  <li>**PK:** Stav bezvědomí. Postava si po oživení nepamatuje nic, co se stalo od momentu PK až po samotné oživení.</li>
+  <li>**SelfCK:** Svoji postavu můžete definitivně zabít bez schválení Admin Teamu. Je však zakázáno využívat SelfCK k účelovému vyhýbání se IC následkům, narušování probíhající RP situace nebo k záměrnému poškozování ostatních hráčů či jejich RP.</li>
+  <li>**CK jinému hráči:** K udělení CK jinému hráči potřebujete potvrzení od Admin Teamu přes ticket. Musí být kvalitně zaRPeno a sledováno někým z členů AT.</li>
+</ul>
+</Step>
+
+<Step title="NVL (Not Valuing Life)" icon="person-falling">
+<div id="step-nvl" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Nevážení si života.**
+Úmyslné ohrožování života své postavy bez adekvátního důvodu.
+
+**Příklady:**
+
+<ul>
+  <li>Úmyslné skákání pod jedoucí vozidla nebo pod vlak.</li>
+  <li>Nerespektování zjevných hrozeb, které by v realitě vedly k jisté smrti.</li>
+</ul>
+</Step>
+
+<Step title="VDM (Vehicle Deathmatch)" icon="car-burst">
+<div id="step-vdm" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Využití vozidla za účelem zabití.**
+Bezdůvodné přejíždění hráčů nebo narážení do nich za účelem jejich eliminace.
+
+**Výjimka:**
+
+<ul>
+  <li>Vozidlo může být využito jako donucovací prostředek ze strany LSPD (např. zatarasení cesty, PIT manévr v přiměřené rychlosti)</li>
+</ul>
+</Step>
+
+<Step title="KOS (Kill on Sight)" icon="crosshairs">
+<div id="step-kos" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+
+**Zabití na první pohled.**
+Bezdůvodné zabíjení hráčů bez předešlé adekvátní RP akce nebo interakce.
+
+**Pravidla:**
+
+<ul>
+  <li>Vždy musí předcházet důvod a komunikace (pokud to situace dovoluje).</li>
+  <li>Střelba bez varování je povolena pouze ve velmi specifických situacích (např. odveta v probíhajícím konfliktu).</li>
+</ul>
+</Step>
+
+<Step title="FailRP" icon="triangle-exclamation">
+<div id="step-technika" style={{ position: "relative", top: "-110px", visibility: "hidden" }} />
+**Porušení herních pravidel a standardů RP.**
+
+**Mezi FailRP řadíme:**
+
+- Zneužívání animací k probugnutí přes stěny nebo pro výhodu při střelbě.
+- Úmyslné vyhýbání se RP interakci.
+- Nedostatečně zaRPené situace.
+- Pouštění nevhodného obsahu na televizích, který narušuje RP.
+- Záměrné kažení RP (Trolling).
+- Zákaz využívání **jednostopých vozidel** (např. motorky; mopedy) během aktivit jako je:
+  - Prodej drog
+  - Pickpocketing
+  - Loupeže klenotnictví
+  - Loupeže obchodů
+  - Na jiné aktivity se toto pravidlo nevztahuje.
+
+</Step>
+
+<Step title="Bugs" icon="bug">
+**Povinnost hlášení chyb.**
+Hráč je povinen všechny nalezené bugy nahlásit Admin Teamu.
+
+<ul>
+  <li>Zneužívání bugů je přísně zakázáno a trestáno banem.</li>
+  <li>Všechny bugy, které vás nezvýhodňují, je i tak nutné zaRPit.</li>
+  <li>Hráč nesmí vyžadovat po vedení projektu odměnu za nalezení bugu.</li>
+</ul>
+</Step>
+
+<Step title="Cheating &amp; modifikace hry" icon="laptop-code">
+**Zákaz získávání neoprávněné herní výhody.**
+
+Je přísně zakázáno používat jakýkoliv software, modifikace, skripty, makra či jiné prostředky, které hráči poskytují neoprávněnou herní výhodu, umožňují obcházet herní mechaniky nebo získávat informace, které nejsou běžně dostupné.
+
+**Mezi zakázané prostředky patří zejména:**
+
+<ul>
+  <li>Cheat menus, Aimbot, Silent Aim, ESP a Wallhack.</li>
+  <li>Modifikace odstraňující vegetaci, objekty, stíny nebo jiné překážky (No Bushes, No Props apod.).</li>
+  <li>Modifikace odstraňující či omezující zpětný ráz zbraní.</li>
+  <li>Externí zaměřovače (Crosshair), včetně zaměřovačů integrovaných v monitoru.</li>
+  <li>Skripty a makra automatizující herní činnosti za účelem získání výhody.</li>
+  <li>Svítivé či jinak nepřirozeně zvýrazněné textury hráčů, vozidel, zbraní nebo předmětů.</li>
+  <li>Modifikace neoprávněně upravující vlastnosti vozidel, zbraní či postav.</li>
+  <li>Prostředky umožňující obcházení bezpečnostních systémů projektu.</li>
+</ul>
+
+**Povolené modifikace:**
+
+Grafické, zvukové a jiné kosmetické modifikace jsou povoleny, pokud neposkytují neoprávněnou herní výhodu, neodstraňují herní překážky ani jinak nenarušují férové herní prostředí.
+
+Výše uvedený seznam není úplný. Skutečnost, že konkrétní prostředek není v pravidlech výslovně uveden, neznamená, že je jeho použití povoleno.
+
+V případě pochybností je hráč povinen před použitím konkrétní modifikace konzultovat její přípustnost s Admin Teamem.
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="user-check" iconType="solid" className="mr-2" /> Pravidla feedbacků
+
+<Steps>
+
+
+<Step title="Pravidla Feedbacků" icon="comment">
+**Zásady pro podávání zpětné vazby.** Tyto pravidla se vztahuje pro všechny feedbacky.
+
+**Co je povoleno:**
+
+<ul>
+	<li>
+		Lehké vulgarity, pokud jsou součástí běžného vyjadřování a nejsou namířeny
+		osobně, aby někomu ublížili či ho ponížili.
+	</li>
+</ul>
+
+**Feedback může být smazán, pokud:**
+
+<ul>
+	<li>
+		Osobně útočí na konkrétního hráče, člena Staff Teamu nebo vedení projektu.
+	</li>
+	<li>
+		Obsahuje nevhodné označení (rasistické, xenofobní, hanlivé přezdívky apod.).
+	</li>
+	<li>
+		Je záměrně provokativní nebo sepsán pouze za účelem vyvolání konfliktu.
+	</li>
+	<li>Obsahuje nepravdivá tvrzení nebo záměrně zkreslené a lživé informace.</li>
+	<li>Je opakovaně zasílán po předchozím smazání bez věcné změny obsahu.</li>
+</ul>
+
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="user-gear" iconType="solid" className="mr-2" /> Pravidla Characterů
+
+<div
+  id="step-charactery"
+  style={{ position: "relative", top: "-110px", visibility: "hidden" }}
+/>
+
+Pravidla pro tvorbu a chování vaší postavy.
+
+<Steps>
+
+<Step title="Jméno a identita" icon="id-card">
+**Omezení jmen vaší postavy.**
+Vaše jméno musí působit realisticky a nesmí porušovat pravidla.
+
+**Je zakázáno:**
+
+<ul>
+  <li>Jména známých osobností (zpěváci, influenceři, politici apod.).</li>
+  <li>Česká/slovenská jména bez povolení (např. Pepa Novák).</li>
+  <li>Vtipná nebo nevhodná jména (např. Tomáš Jedno, Bill Board).</li>
+  <li>Náhodné kombinace písmen (např. Dsds Ddd).</li>
+</ul>
+
+<div className="relative group overflow-hidden p-5 bg-white/[0.03] border border-white/10 border-l-[#d6c100]/50 border-l-4 rounded-r-2xl rounded-l-md transition-all hover:bg-white/[0.05] hover:border-l-[#d6c100] mt-4 mb-4">
+	<div className="relative flex items-center gap-4">
+		<Icon
+			icon="lightbulb"
+			iconType="solid"
+			color="#d6c100"
+			size={26}
+			className="opacity-80 group-hover:opacity-100 transition-opacity shrink-0"
+		/>
+		<p className="text-white/60 text-sm m-0">
+			V případě zájmu o české/slovenské jméno kontaktujte **Admin Team** přes
+			ticket na Discordu.
+		</p>
+	</div>
+</div>
+</Step>
+
+<Step title="Pohlaví a Roleplay" icon="venus-mars">
+  **RPení opačného pohlaví.** Je zakázáno RPit druhé pohlaví bez předchozího
+  povolení od Admin Teamu.
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="dog" iconType="solid" className="mr-2" /> Pravidla pro Pedy
+
+<div
+  id="step-ped"
+  style={{ position: "relative", top: "-110px", visibility: "hidden" }}
+/>
+
+Pravidla pro hraní za zvířecí postavy (nejčastěji psy).
+
+<Steps>
+
+<Step title="Schválení postavy" icon="check-double">
+  **Povolení od AT.** Hraní za Peda (nejčastěji K-9 pes) je povoleno pouze po
+  schválení Admin Teamem přes ticket na Discordu. S výjimkou u Civilian PEDů, je
+  tam platí jiná regulace zmíněna v sekci "Civilians".
+</Step>
+
+<Step title="Realismus a Powergaming" icon="paw">
+  **Zvířecí instinkty.** Zvíře se musí chovat realisticky. Je přísně zakázáno:
+  <ul>
+    <li>Mluvit nebo komunikovat jako člověk.</li>
+    <li>Provádět úkony, které nejsou pro daný druh fyzicky možné.</li>
+  </ul>
+</Step>
+
+<Step title="K-9 Psi" icon="handcuffs">
+  **Možnosti K-9 psů.** V případě schváleného K-9 PEDa, následným doložením o
+  správném zaerpení, může služební pes (K-9) provádět tyto úkony:
+  <ul>
+    <li>Posílání lokací (10-20) a Panic Buttonu (10-99).</li>
+    <li>
+      Otevírání dveří vozidla (pouze v těsné blízkosti aktuálního handlera),
+      také se vztahuje i na normální dveře.
+    </li>
+    <li>**Poznámka:** Výše uvedené se nevztahuje na dveře cel (CPZ).</li>
+  </ul>
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="shield-halved" iconType="solid" className="mr-2" /> Los Santos Police Department
+
+<div
+  id="step-lspd"
+  style={{ position: "relative", top: "-110px", visibility: "hidden" }}
+/>
+
+Sekce věnovaná pravidlům a informacím pro příslušníky policejního sboru.
+
+<Steps>
+<Step title="Nábory" icon="user-plus">
+
+<ul>
+  <li>
+    V případě propuštění/vyhození z LSPD je nutné vyčkat minimálně 24 hodin, než
+    se budete moci znovu ucházet o přijetí.
+  </li>
+  <li>LSPD si vyhrazuje právo nenabrat kohokoliv bez udání důvodu.</li>
+</ul>
+
+</Step>
+
+<Step title="Pravidla Korupce" icon="hand-holding-dollar">
+Korupce je povolena pouze po schválení Admin Teamem přes ticket.
+
+**Co se bere jako korupce:**
+
+- Vědomé vynášení interních informací LSPD, výjimkou jsou specifické situace jako únosy a další
+- Přivlastňování si věcí suspectů (včetně financí jídla a pití). Každá jednotka LEO je povinna předměty **před opuštěním stanice** odevzdat mezi důkazní materiál. Případně **do 5 hodin** od začátku řešení incidentu.
+
+<div className="relative group overflow-hidden p-5 bg-white/[0.03] border border-white/10 border-l-[#ef4444]/50 border-l-4 rounded-r-2xl rounded-l-md transition-all hover:bg-white/[0.05] hover:border-l-[#ef4444] mt-4 mb-4">
+	<div className="relative flex items-center gap-4">
+		<Icon
+			icon="triangle-exclamation"
+			iconType="solid"
+			color="#ef4444"
+			size={26}
+			className="opacity-80 group-hover:opacity-100 transition-opacity shrink-0"
+		/>
+		<p className="text-white/60 text-sm m-0">
+			V případě nepovolené korupce se trestá **permanentním banem**!
+		</p>
+	</div>
+</div>
+</Step>
+
+<Step title="Pravidla CPZ" icon="lock">
+**Pobyt v celách předběžného zadržení (CPZ).**
+Pro odpočet času v CPZ musí být hráč aktivně IC napojen na serveru.
+
+**Pravidla:**
+
+<ul>
+  <li>Čas strávený v CPZ se počítá pouze v případě, že je hráč IC napojen na serveru. V případě, že je hráč AFK nebo offline, čas se nepočítá. V případě, že hráč strávil v CPZ 24 hodin, může být propuštěn.</li>
+</ul>
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="headset" iconType="solid" className="mr-2" /> Komunikace s AT
+
+<div
+  id="step-komunikace"
+  style={{ position: "relative", top: "-110px", visibility: "hidden" }}
+/>
+
+Pravidla pro komunikaci s Admin Teamem.
+
+<Steps>
+
+<Step title="Soukromé zprávy (DMs)" icon="envelope">
+  **Zákaz vypisování soukromých PM.** Je přísně zakázáno kontaktovat členy Admin
+  Teamu do soukromých zpráv na Discordu. Veškeré problémy řešte přes **ticket
+  systém** nebo v příslušných OOC kanálech.
+</Step>
+
+<Step title="Žádosti o ošetření" icon="heart-pulse">
+  **Zákaz žádostí IC cestou.** Je zakázáno žádat o tzv. "pofoukání" nebo
+  "probrání" (heal/revive) prostřednictvím IC nebo RP akcí. Pokud máte technický
+  problém, řešte jej přes OOC.
+</Step>
+
+<Step title="Respektování rozhodnutí AT" icon="users">
+  Každý hráč je povinen respektovat finální rozhodnutí admin teamu.
+</Step>
+
+</Steps>
+
+---
+
+## <Icon icon="registered" iconType="solid" className="mr-2" /> Soulad s licenčními podmínkami
+
+<div
+  id="step-legal"
+  style={{ position: "relative", top: "-110px", visibility: "hidden" }}
+/>
+
+Projekt Lion Police Roleplay je **nekomerční fanouškovský projekt** provozovaný v souladu s [Rockstar Games Fan Content Policy](https://www.rockstargames.com/legal) a [podmínkami platformy FiveM (Cfx.re)](https://fivem.net/terms).
+
+<div
+  style={{
+    display: "flex",
+    justifyContent: "center",
+    marginTop: "10px",
+    paddingBottom: "10px",
+  }}
+>
+  <div
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: "8px",
+      padding: "10px 14px",
+      borderRadius: "12px",
+      backgroundColor: "var(--mint-bg-soft, rgba(214, 193, 0, 0.05))",
+      border: "1px solid rgba(214, 193, 0, 0.2)",
+      color: "#d6c100",
+      fontSize: "12px",
+      fontWeight: "700",
+      letterSpacing: "0.05em",
+      textTransform: "uppercase",
+    }}
+    className="dark:bg-black/40 dark:border-[#d6c100]/20"
+  >
+    <Icon icon="clock-rotate-left" iconType="solid" color="#d6c100" />
+    <span>Poslední aktualizace pravidel: 30. 11. 2026</span>
+  </div>
+</div>
