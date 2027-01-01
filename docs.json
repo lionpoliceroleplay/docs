@@ -1,6 +1,6 @@
 {
   "theme": "aspen",
-  "name": "🦁 Lion Police Roleplay",
+  "name": "Lion Police Roleplay",
   "colors": {
     "primary": "#d6c100",
     "light": "#bdad00",
@@ -9,7 +9,7 @@
   "favicon": "public/logo.png",
   "backgroundImage": "https://img.freepik.com/free-vector/dark-hexagonal-background-with-yellow-gradients_79603-1457.jpg",
   "metadata": {
-    "og:title": "Lion Police Roleplay - Oficiální Pravidla",
+    "og:title": "Lion Police Roleplay - Oficiální Guide",
     "og:description": "Vstupte do světa Lion Police Roleplay. Kompletní přehled pravidel, informací o LSPD a civilním životě na našem serveru.",
     "og:image": "https://i.imgur.com/8Q9S8Xj.png",
     "twitter:card": "summary_large_image"
@@ -20,15 +20,35 @@
         "tab": "Guide",
         "groups": [
           {
-            "group": "🦁 Lion Police Roleplay - Guide",
-			"pages": ["index", "civilian", "civilian-system", "discord", "branding"]
+            "group": "🚀 Začínáme",
+            "pages": [
+              "index",
+              "getting-started",
+              "connect",
+              "faq"
+            ]
+          },
+          {
+            "group": "📚 Pravidla a systémy",
+            "pages": [
+              "rules",
+              "civilian",
+              "discord",
+              "civilian-system"
+            ]
+          },
+          {
+            "group": "📌 Ostatní",
+            "pages": [
+              "branding"
+            ]
           }
         ]
       }
     ],
     "global": {
       "anchors": [
-		{
+        {
           "anchor": "Trello",
           "href": "https://trello.lionsproject.eu/",
           "icon": "trello"
@@ -42,6 +62,11 @@
           "anchor": "Duty Times",
           "href": "https://duty.lionsproject.eu/",
           "icon": "clock"
+        },
+        {
+          "anchor": "TikTok",
+          "href": "https://www.tiktok.com/@lionpolicerp",
+          "icon": "tiktok"
         }
       ]
     }
